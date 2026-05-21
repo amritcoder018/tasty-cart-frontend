@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+         <link rel="stylesheet" href="css/headerStyle.css">
+
+     <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Document</title>
+    <style>
+      .carousel-img {
+  height: 70vh;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 20%;
+  text-align: left;
+}
+
+.carousel-caption h2 {
+  font-size: 2.5rem;
+}
+
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 45vh;
+  }
+
+  .carousel-caption {
+    bottom: 10%;
+    text-align: center;
+  }
+
+  .carousel-caption h2 {
+    font-size: 1.5rem;
+  }
+}
+  .card-img-top{
+    transform: scale(1);
+    filter:brightness(60%);
+    transition: transform 0.3s ease;
+    height: 300px;
+    object-fit: cover;
+  }
+  .card-img-top:hover{
+    transform: scale(1.02);
+    transition: transform 0.3s ease;
+  }
+  .cat-card{
+    transition: box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
+  }
+  .cat-card:hover{
+    box-shadow: 0 10px 20px rgb(64, 29, 3);
+    transform: scale(1.05);
+    transition: box-shadow 0.3s ease;
+    transition: transform 0.3s ease;
+  }
+  .cuisine-container{
+    background-color: rgb(209, 230, 177);
+  }
+  .food-container
+    {
+      background-color: rgb(47, 46, 46);
+    }
+    .category-container{
+      background-color: rgb(255, 255, 193);
+    }
+ .food-grid-container.compact {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.food-grid-container.compact .food-card {
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  overflow: hidden;
+  text-align: center;
+}
+
+.food-grid-container.compact img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+.video-div{
+/* object-fit:cover; */
+/* height: 350px; */
+overflow: hidden;
+}
+video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.food-grid-container.compact p {
+  margin: 0;
+  padding: 0.25rem 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-img-topp {
+  height: 90px;
+  object-fit: cover;
+}
+.video-btn {
+  top: 70%;
+  left: 50%;
+  min-width: 20%;
+  max-width: 60%;
+  transform: translate(-50%, -50%); /* true centering */
+  z-index: 2;
+}
+
+    </style>
+</head>
+<body>
+   <header  class="sticky-top">
+      <nav class="navbar navbar-expand-md navbar-dark bg-transparent border-radius-10px p-3">
+  <!-- dynamically insert header element -->
+</nav>
+ </header>
+
+    <main class="bg-light">
+      <div id="mainCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="images/food-images/nonveg.jpg" class="d-block w-100 carousel-img" alt="Delicious Food">
+      <div class="carousel-caption">
+        <h2 class="fw-bold">Delicious Meals</h2>
+        <p>Freshly prepared, delivered fast</p>
+        <a href="/menu.html" class="btn btn-warning rounded-pill px-4">
+          Order Now
+        </a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/food-images/gulab2.jpg" class="d-block w-100 carousel-img" alt="Fast Delivery">
+      <div class="carousel-caption">
+        <h2 class="fw-bold">Fast Delivery</h2>
+        <p>Hot food at your doorstep</p>
+        <a href="/menu.html" class="btn btn-warning rounded-pill px-4">
+          Explore Menu
+        </a>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="images/food-images/samosa.jpg" class="d-block w-100 carousel-img" alt="Offers">
+      <div class="carousel-caption">
+        <h2 class="fw-bold">Special Offers</h2>
+        <p>Save more on your favorite dishes</p>
+        <a href="/menu.html" class="btn btn-warning rounded-pill px-4">
+          View Offers
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+  
+<div class="container cuisine-container my-1 mx-auto w-75 h-75 p-1 rounded-4 shadow video-div position-relative">
+  <video autoplay muted loop playsinline class="rounded">
+    <source src="offer.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <button class="video-btn  btn btn-warning position-absolute rounded-3" id="discount-explore">
+    Order Now
+  </button>
+</div>
+  <div class="container cuisine-container my-4 p-4 rounded-4 shadow">
+    <h2 class="text-success p-3 text-center">
+    Enjoy different flavors from different cuisines
+  </h2>
+    <div class="row gx-4 gy-4" id="cuisine-div">
+      <!-- dynamic alocation from js -->
+
+    </div>
+  </div>
+<div class="container food-container my-4 p-4 rounded-4 shadow">
+
+  <h2 class="text-warning p-3 text-center">
+    Order your favorite food now!
+  </h2>
+
+  <div id="foodCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="row g-4">
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/hakkanoodle.jpg" class="card-img-top rounded" alt="Hakka Noodles">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  Indo-Chinese Delights
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/biryani.jpg" class="card-img-top rounded" alt="Biryani">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  Authentic Biryani
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/idlidhosa.jpg" class="card-img-top rounded" alt="Dosa">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  South Indian Classics
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="row g-4">
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/butterchicken.jpg" class="card-img-top rounded" alt="Butter Chicken">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  Butter Chicken Magic
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/hakkanoodle.jpg" class="card-img-top rounded" alt="Noodles">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  Street-Style Noodles
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="shadow p-3 bg-body rounded h-100">
+              <div class="position-relative card-img-wrapper">
+                <img src="images/food-images/biryani.jpg" class="card-img-top rounded" alt="Biryani">
+                <h4 class="text-white fw-bold position-absolute top-50 start-0 translate-middle-y p-4">
+                  Royal Dum Biryani
+                </h4>
+                <button class="btn btn-warning rounded-5 position-absolute bottom-0 start-50 translate-middle mb-4">
+                  Explore now
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#foodCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon fw-bold"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#foodCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon fw-bold"></span>
+    </button>
+
+  </div>
+</div>
+<div class="container category-container rounded-3 mb-3 py-4">
+  <h3 class="fw-bold text-warning text-center py-2">Select From different Categories</h3>
+  <div class="row g-4" id="category-display">
+    <!-- repeat cards -->
+  </div>
+</div>
+    </main>
+
+    <footer class="bg-dark text-light pt-5">
+ 
+</footer>
+
+                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+                                          <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+                 <script type="module" src="java-script/websiteTemp.js" data-current-tab="0"></script>
+                 <script src="java-script/home.js"></script>
+
+</body>
+</html>

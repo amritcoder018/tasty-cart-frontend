@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+     <link rel="stylesheet" href="/css/headerStyle.css">
+     <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>TastyCart</title>
+    <style>
+  
+
+    </style>
+</head>
+<body>
+   <header  class="sticky-top" id="mainHeader">
+      <nav class="navbar navbar-expand-md navbar-dark bg-transparent border-radius-10px p-3">
+    <!-- dynamically added nav bar -->
+</nav>
+ </header>
+<main>
+  <div class="search-filter d-flex justify-content-between" id="subSticky">
+    <div class="d-flex px-3">
+    <!-- FILTER TOGGLE BUTTON -->
+<div class="d-flex justify-content-end my-3 position-relative">
+  <button
+    class="btn btn-outline-primary fit-content "
+    data-bs-toggle="collapse"
+    data-bs-target="#filterPanel"
+    id="filter-btn"
+  >
+   <i class="fa-solid fa-filter"></i> Filters
+   <div class="bg-primary text-white rounded" id="arrow-toggle"><i class="fa-solid fa-angles-down"></i></div> 
+  </button>
+   <span
+    class="position-absolute top-50 start-100 translate-middle
+           badge rounded-pill d-flex align-items-center justify-content-center bg-dark d-none"
+           id="filter-count"
+  >
+    0
+  </span>
+</div>
+
+<!-- COLLAPSIBLE FILTER PANEL -->
+<div class="collapse position-absolute start-0 top-100 m-3 rounded shadow" id="filterPanel">
+  <div class="card shadow-sm p-3 text-white" style="width: 400px;max-width: 95vw;">
+
+    <div class="row g-0">
+
+      <!-- LEFT NAVIGATION -->
+      <div class="col-4">
+        <div class="nav flex-column nav-pills me-3" role="tablist">
+          <button class="nav-link border mb-1 text-white active" data-bs-toggle="pill" data-bs-target="#priceTab">
+            Price
+          </button>
+          <button class="nav-link border mb-1 text-white" data-bs-toggle="pill" data-bs-target="#categoryTab">
+            Category
+          </button>
+          <button class="nav-link border mb-1 text-white" data-bs-toggle="pill" data-bs-target="#cuisineTab">
+            Cuisine
+          </button>
+          <button class="nav-link border mb-1 text-white" data-bs-toggle="pill" data-bs-target="#tagsTab">
+            Tags
+          </button>
+          <button class="nav-link border mb-1 text-white" data-bs-toggle="pill" data-bs-target="#vegTab">
+            Preference
+          </button>
+          <button class="nav-link border mb-1 text-white" data-bs-toggle="pill" data-bs-target="#sortTab">
+            Sort
+          </button>
+        </div>
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-8 ps-4">
+        <div class="tab-content">
+
+          <!-- PRICE -->
+          <div class="tab-pane fade show active" id="priceTab">
+            <h6 class="fw-bold d-inline-block">Price Range</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="price-range"> <i class="text-white fa-solid fa-trash"></i> </button>
+            <div class="d-flex gap-2 mb-3">
+              <input type="number" class="form-control" placeholder="Min ₹" id="minPrice">
+              <input type="number" class="form-control" placeholder="Max ₹" id="maxPrice">
+            </div>
+            <label for="discount-from">Starting Discount:<span class="text-success fw-semibold fs-5" id="discount-disp"> 0%</span></label>
+            <input type="range" class="form-range" min="0" max="50" step="5" value="0" id="discount-from">
+          </div>
+
+          <!-- CATEGORY -->
+          <div class="tab-pane fade" id="categoryTab">
+            <h6 class="fw-bold d-inline-block">Food Category</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="category"> <i class="text-white fa-solid fa-trash"></i> </button>
+            <div class="row">
+              <div class="col-6">
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="bread">
+                  <label class="form-check-label">Bread</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="dessert">
+                  <label class="form-check-label">Dessert</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="snacks">
+                  <label class="form-check-label">Snacks</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="breakfast/tiffin">
+                  <label class="form-check-label">Breakfast/ Tiffin</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="starters">
+                  <label class="form-check-label">Starters</label>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="ice-cream and beverages">
+                  <label class="form-check-label">ice-cream & beverages</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="main course">
+                  <label class="form-check-label">Main Course</label>
+                </div>
+                <div class="form-check">
+                  <input class="form-check-input category" type="checkbox" value="rice">
+                  <label class="form-check-label">Rice</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CUISINE -->
+          <div class="tab-pane fade" id="cuisineTab">
+            <h6 class="fw-bold d-inline-block">Cuisine</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="cuisine"> <i class="text-white fa-solid fa-trash"></i> </button>
+             <div class="row">
+            <div class="col-8">
+            <div class="form-check">
+              <input class="form-check-input cuisine" type="checkbox" value="south-Indian">
+              <label class="form-check-label">South Indian</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input cuisine" type="checkbox" value="north-Indian">
+              <label class="form-check-label">North Indian</label>
+            </div>
+            </div>
+            <div class="col-8">
+            <div class="form-check">
+              <input class="form-check-input cuisine" type="checkbox" value="indian-Chinese">
+              <label class="form-check-label">Indian Chinese</label>
+            </div>
+             <div class="form-check">
+              <input class="form-check-input cuisine" type="checkbox" value="western">
+              <label class="form-check-label">Western</label>
+            </div>
+          </div>
+          </div>
+          </div>
+
+          <!-- TAGS -->
+          <div class="tab-pane fade" id="tagsTab">
+            <h6 class="fw-bold d-inline-block">Tags</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="tags"> <i class="text-white fa-solid fa-trash"></i> </button>
+            <div class="row">
+            <div class="col-6">
+            <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="popular">
+              <label class="form-check-label">Popular</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="spicy">
+              <label class="form-check-label">Spicy</label>
+            </div>
+               <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="cold">
+              <label class="form-check-label">Cold</label>
+            </div>
+             <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="fast-food">
+              <label class="form-check-label">Fast Food</label>
+            </div>
+            </div>
+            <div class="col-6">
+               <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="salty">
+              <label class="form-check-label">Salty</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="sweet">
+              <label class="form-check-label">Sweet</label>
+            </div>
+               <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="drink">
+              <label class="form-check-label">Drink</label>
+            </div>
+             <div class="form-check">
+              <input class="form-check-input tag" type="checkbox" value="healthy">
+              <label class="form-check-label">Healthy</label>
+            </div>
+              </div>
+              </div>
+          </div>
+
+          <!-- VEG / NON-VEG -->
+          <div class="tab-pane fade" id="vegTab">
+            <h6 class="fw-bold d-inline-block">Food Preference</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="veg-nonveg"> <i class="text-white fa-solid fa-trash"></i> </button>
+            <div class="form-check">
+              <input class="form-check-input veg-nonveg" type="radio" name="vegType" value="veg">
+              <label class="form-check-label">Veg</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input veg-nonveg" type="radio" name="vegType" value="non-veg">
+              <label class="form-check-label">Non-Veg</label>
+            </div>
+          </div>
+
+          <!-- SORT -->
+          <div class="tab-pane fade" id="sortTab">
+            <h6 class="fw-bold d-inline-block">Sort by Price</h6>
+            <button class="btn btn-sm btn-outline-danger reset-filter mb-2" data-filter="sorting"> <i class="text-white fa-solid fa-trash"></i> </button>
+            <div class="form-check">
+              <input class="form-check-input sorting" type="radio" name="sorting" value="ascend">
+              <label class="form-check-label">Low → High</label>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input sorting" type="radio" name="sorting" value="decend">
+              <label class="form-check-label">High → Low</label>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="d-flex justify-content-end gap-3 mt-3">
+      <button class="btn btn-warning reset-filter text-dark" data-filter="all">Reset</button>
+      <button class="btn btn-primary text-white" id="applyFilters">Apply Filters</button>
+    </div>
+
+  </div>
+</div>
+
+
+</div>
+
+    <div class="d-flex m-3 fit-content">
+      <input type="text" id="search-bar" placeholder="Search for dishes..." class="form-control">
+      <button class="btn btn-warning" id="search-btn"><i class="fa-solid fa-search"></i></button>
+    </div>
+  </div>
+  <div class="search-result-title d-flex justify-content-between align-items-center px-5">
+    <p class="fw-semibold text-secondary m-auto fst-italic text-wrap" id="filter-search-remarks">All available food items are listed below:</p>
+    <button class="btn btn-secondary shadow fw-semibold rounded p-2 d-none" id="show-all-btn"><i class="d-none d-md-block fa-solid fa-arrow-down-short-wide"></i>Show all</button>
+  </div>
+    <div class="container my-5">
+  <div class="row g-3 mx-auto" id="card-box">
+    <div class="position-relative mx-auto d-flex justify-content-center" id="empty-state">
+      <img src="/images/others/empty.png" width="75%" height="75%" alt="empty" class="rounded shadow " id="empty-img">
+      <h3 class="position-absolute top-50 start-50 translate-middle text-secondary fst-italic fw-bold fs-1" id="empty-text">Loading.....</h3>
+    </div>
+
+  </div>
+</div>
+
+</main>
+<footer class="bg-dark text-light pt-5">
+ <!-- dynamically added footer -->
+</footer>
+        
+   
+                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+                         <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<script type="module" src="java-script/websiteTemp.js" data-current-tab="1"></script>
+<script type="module" src="/java-script/menu.js"></script>
+</body>
+</html>

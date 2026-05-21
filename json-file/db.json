@@ -1,0 +1,1034 @@
+{
+  "recipe": [
+    {
+      "id": 1,
+      "img_src": "gulab2.jpg",
+      "title": "Gulab Jamun",
+      "isFav": true,
+      "description": "medium size soft sugar syrup soaked balls",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 20,
+      "quantity_type": "piece",
+      "tags": [
+        "popular",
+        "sweet"
+      ],
+      "category": [
+        "dessert"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "milk",
+        "sugar",
+        "maida"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "condensed milk",
+          "price": 40
+        }
+      ],
+      "favTimestamp": 1771326774904
+    },
+    {
+      "id": 2,
+      "img_src": "paneert.jpg",
+      "title": "Paneer Tikka",
+      "description": "grilled paneer cubes marinated in spicy yogurt masala",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 220,
+      "quantity_type": "plate",
+      "tags": [
+        "popular",
+        "spicy"
+      ],
+      "category": [
+        "starters"
+      ],
+      "discount": 15,
+      "ingredients": [
+        "paneer",
+        "curd",
+        "capsicum"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "green chutney",
+          "price": 20
+        },
+        {
+          "id": 2,
+          "title": "mayonnaise",
+          "price": 20
+        }
+      ],
+      "isFav": true,
+      "favTimestamp": 1771300395177
+    },
+    {
+      "id": 3,
+      "img_src": "biryani.jpg",
+      "title": "Chicken Biryani",
+      "description": "aromatic basmati rice cooked with spicy chicken masala",
+      "isVeg": false,
+      "cuisine": "north-Indian",
+      "mrp_price": 300,
+      "quantity_type": "plate",
+      "tags": [
+        "popular",
+        "spicy"
+      ],
+      "category": [
+        "rice",
+        "main course"
+      ],
+      "discount": 20,
+      "ingredients": [
+        "chicken",
+        "rice",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra raita",
+          "price": 30
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769768763770
+    },
+    {
+      "id": 4,
+      "img_src": "coldcoffee2.jpg",
+      "title": "Cold Coffee",
+      "description": "chilled coffee blended with milk and ice cream",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 150,
+      "quantity_type": "glass",
+      "tags": [
+        "sweet",
+        "drink"
+      ],
+      "category": [
+        "ice-cream and beverages"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "sugar"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra ice cream scoop",
+          "price": 25
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769327777557
+    },
+    {
+      "id": 5,
+      "img_src": "samosa.jpg",
+      "title": "Samosa",
+      "description": "crispy fried pastry with spicy potato filling",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 25,
+      "quantity_type": "piece",
+      "tags": [
+        "popular",
+        "spicy",
+        "salty"
+      ],
+      "category": [
+        "snacks"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "potato",
+        "flour",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "mint chutney",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "img_src": "food.jpg",
+      "title": "Pani Puri",
+      "description": "crispy puris filled with tangy spicy water",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 60,
+      "quantity_type": "plate",
+      "tags": [
+        "spicy"
+      ],
+      "category": [
+        "snacks"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "puri",
+        "potato",
+        "tamarind"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra puri",
+          "price": 20
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769442683382
+    },
+    {
+      "id": 7,
+      "img_src": "idli.jpg",
+      "title": "Idli Sambhar",
+      "description": "steamed rice cakes served with sambhar",
+      "isVeg": true,
+      "cuisine": "south-Indian",
+      "mrp_price": 80,
+      "quantity_type": "plate",
+      "tags": [
+        "popular",
+        "healthy"
+      ],
+      "category": [
+        "breakfast/tiffin"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "rice",
+        "dal"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra sambhar",
+          "price": 20
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769414416110
+    },
+    {
+      "id": 8,
+      "img_src": "dhosa.jpg",
+      "title": "Masala Dosa",
+      "description": "crispy dosa stuffed with spicy potato masala",
+      "isVeg": true,
+      "cuisine": "south-Indian",
+      "mrp_price": 120,
+      "quantity_type": "plate",
+      "tags": [
+        "popular"
+      ],
+      "category": [
+        "breakfast/tiffin"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "rice",
+        "potato"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra chutney",
+          "price": 15
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769308702872
+    },
+    {
+      "id": 9,
+      "img_src": "vegburger.jpg",
+      "title": "Veg Burger",
+      "description": "crispy veg patty with lettuce and mayo",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 140,
+      "quantity_type": "piece",
+      "tags": [
+        "fast-food"
+      ],
+      "category": [
+        "starters"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "bun",
+        "vegetables"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "cheese slice",
+          "price": 30
+        }
+      ],
+      "isFav": false
+    },
+    {
+      "id": 10,
+      "img_src": "pizza.jpg",
+      "title": "Margherita Pizza",
+      "description": "classic pizza with cheese and tomato sauce",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 250,
+      "quantity_type": "medium",
+      "tags": [
+        "popular",
+        "salty"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 15,
+      "ingredients": [
+        "cheese",
+        "flour"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra cheese",
+          "price": 50
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769308706740
+    },
+    {
+      "id": 11,
+      "img_src": "friedrice2.jpg",
+      "title": "Veg Fried Rice",
+      "description": "stir fried rice with vegetables",
+      "isVeg": true,
+      "cuisine": "indian-Chinese",
+      "mrp_price": 180,
+      "quantity_type": "plate",
+      "tags": [],
+      "category": [
+        "rice",
+        "main course"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "rice",
+        "vegetables"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra veggies",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "img_src": "hakkanoodle2.jpg",
+      "title": "Hakka Noodles",
+      "description": "indo-chinese style noodles",
+      "isVeg": true,
+      "cuisine": "indian-Chinese",
+      "mrp_price": 170,
+      "quantity_type": "plate",
+      "tags": [
+        "spicy"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "noodles",
+        "vegetables"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra sauce",
+          "price": 20
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769308709724
+    },
+    {
+      "id": 13,
+      "img_src": "vanila.jpg",
+      "title": "Vanilla Ice-cream",
+      "description": "classic vanilla scoop",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 90,
+      "quantity_type": "scoop",
+      "tags": [
+        "sweet",
+        "cold"
+      ],
+      "category": [
+        "dessert",
+        "ice-cream and beverages"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "milk",
+        "vanilla"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "chocolate syrup",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "img_src": "brownie.jpg",
+      "title": "Chocolate Brownie",
+      "description": "soft chocolate brownie",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 140,
+      "quantity_type": "piece",
+      "tags": [
+        "sweet",
+        "popular"
+      ],
+      "category": [
+        "dessert"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "cocoa",
+        "flour"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "ice cream scoop",
+          "price": 30
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769321357563
+    },
+    {
+      "id": 15,
+      "img_src": "lassi.jpg",
+      "title": "Sweet Lassi",
+      "description": "traditional yogurt drink",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 80,
+      "quantity_type": "glass",
+      "tags": [
+        "sweet",
+        "drink",
+        "cold"
+      ],
+      "category": [
+        "ice-cream and beverages"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "curd",
+        "sugar"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "dry fruits",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "img_src": "rajmachawal.jpg",
+      "title": "Rajma Chawal",
+      "description": "slow cooked rajma curry served with steamed rice",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 190,
+      "quantity_type": "plate",
+      "tags": [
+        "healthy",
+        "spicy"
+      ],
+      "category": [
+        "rice",
+        "main course"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "rajma",
+        "rice",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra ghee",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "img_src": "cholebhature.jpg",
+      "title": "Chole Bhature",
+      "description": "spicy chole served with fluffy bhature",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 210,
+      "quantity_type": "plate",
+      "tags": [
+        "popular"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 12,
+      "ingredients": [
+        "chickpeas",
+        "flour",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra bhatura",
+          "price": 40
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "img_src": "butterchicken.jpg",
+      "title": "Butter Chicken",
+      "description": "creamy tomato based chicken curry",
+      "isVeg": false,
+      "cuisine": "north-Indian",
+      "mrp_price": 320,
+      "quantity_type": "plate",
+      "tags": [
+        "popular",
+        "spicy"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 15,
+      "ingredients": [
+        "chicken",
+        "butter",
+        "tomato"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "butter naan",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "img_src": "plainrice.jpg",
+      "title": "Plain Rice",
+      "description": "steamed basmati rice",
+      "isVeg": true,
+      "cuisine": "general",
+      "mrp_price": 90,
+      "quantity_type": "plate",
+      "tags": [],
+      "category": [
+        "rice",
+        "main course"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "rice"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "dal tadka",
+          "price": 70
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769661697513
+    },
+    {
+      "id": 20,
+      "img_src": "daltadka.jpg",
+      "title": "Dal Tadka",
+      "description": "yellow lentils tempered with spices",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 160,
+      "quantity_type": "bowl",
+      "tags": [],
+      "category": [
+        "main course"
+      ],
+      "discount": 8,
+      "ingredients": [
+        "dal",
+        "ghee",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra tadka",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "img_src": "alooparatha.jpg",
+      "title": "Aloo Paratha",
+      "description": "stuffed paratha with spiced potato filling",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 70,
+      "quantity_type": "piece",
+      "tags": [],
+      "category": [
+        "breakfast/tiffin"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "wheat flour",
+        "potato"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "butter",
+          "price": 15
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769321371086
+    },
+    {
+      "id": 22,
+      "img_src": "poha.jpg",
+      "title": "Poha",
+      "description": "light flattened rice cooked with onions and peanuts",
+      "isVeg": true,
+      "cuisine": "south-Indian",
+      "mrp_price": 60,
+      "quantity_type": "plate",
+      "tags": [
+        "healthy"
+      ],
+      "category": [
+        "breakfast/tiffin"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "poha",
+        "onion",
+        "peanuts"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "lemon wedge",
+          "price": 5
+        }
+      ],
+      "isFav": false,
+      "favTimestamp": 1769414390534
+    },
+    {
+      "id": 23,
+      "img_src": "upma.jpg",
+      "title": "Upma",
+      "description": "semolina cooked with vegetables",
+      "isVeg": true,
+      "cuisine": "south-Indian",
+      "mrp_price": 65,
+      "quantity_type": "plate",
+      "tags": [],
+      "category": [
+        "breakfast/tiffin"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "rava",
+        "vegetables"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra coconut chutney",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "img_src": "frenchfries.jpg",
+      "title": "French Fries",
+      "description": "crispy salted potato fries",
+      "isVeg": true,
+      "cuisine": "western",
+      "mrp_price": 110,
+      "quantity_type": "box",
+      "tags": [
+        "salty"
+      ],
+      "category": [
+        "snacks"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "potato",
+        "oil"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "cheese dip",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "img_src": "chickenmomos.jpg",
+      "title": "Chicken Momos",
+      "description": "steamed dumplings filled with chicken",
+      "isVeg": false,
+      "cuisine": "indian-Chinese",
+      "mrp_price": 180,
+      "quantity_type": "plate",
+      "tags": [
+        "salty",
+        "popular"
+      ],
+      "category": [
+        "starters"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "chicken",
+        "flour"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra spicy chutney",
+          "price": 15
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "img_src": "vegmomos.jpg",
+      "title": "Veg Momos",
+      "description": "steamed dumplings stuffed with vegetables",
+      "isVeg": true,
+      "cuisine": "indian-Chinese",
+      "mrp_price": 150,
+      "quantity_type": "plate",
+      "tags": [],
+      "category": [],
+      "discount": 10,
+      "ingredients": [
+        "vegetables",
+        "flour"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "schezwan sauce",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "img_src": "fishcurry.jpg",
+      "title": "Fish Curry",
+      "description": "spicy fish curry cooked in coastal spices",
+      "isVeg": false,
+      "cuisine": "north-Indian",
+      "mrp_price": 340,
+      "quantity_type": "plate",
+      "tags": [
+        "spicy"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 12,
+      "ingredients": [
+        "fish",
+        "coconut",
+        "spices"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "steamed rice",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "img_src": "eggcurry.jpg",
+      "title": "Egg Curry",
+      "description": "boiled eggs simmered in onion tomato gravy",
+      "isVeg": false,
+      "cuisine": "north-Indian",
+      "mrp_price": 200,
+      "quantity_type": "plate",
+      "tags": [
+        "spicy"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra egg",
+          "price": 25
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "img_src": "paneerbutter.jpg",
+      "title": "Paneer Butter Masala",
+      "description": "rich creamy paneer curry",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 260,
+      "quantity_type": "plate",
+      "tags": [
+        "popular"
+      ],
+      "category": [
+        "main course"
+      ],
+      "discount": 15,
+      "ingredients": [
+        "paneer",
+        "butter",
+        "tomato"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "butter naan",
+          "price": 35
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "img_src": "tandooriroti.jpg",
+      "title": "Tandoori Roti",
+      "description": "whole wheat roti baked in tandoor",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 20,
+      "quantity_type": "piece",
+      "tags": [],
+      "category": [
+        "bread"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "wheat flour"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "butter",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "img_src": "fruitsalad.jpg",
+      "title": "Fruit Salad",
+      "description": "fresh seasonal fruits bowl",
+      "isVeg": true,
+      "cuisine": "general",
+      "mrp_price": 120,
+      "quantity_type": "bowl",
+      "tags": [
+        "healthy"
+      ],
+      "category": [
+        "salad"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "fruits"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "honey drizzle",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "img_src": "mangoshake.jpg",
+      "title": "Mango Shake",
+      "description": "thick mango milkshake",
+      "isVeg": true,
+      "cuisine": "general",
+      "mrp_price": 130,
+      "quantity_type": "glass",
+      "tags": [
+        "veg",
+        "sweet"
+      ],
+      "category": [
+        "ice-cream and beverages"
+      ],
+      "discount": 8,
+      "ingredients": [
+        "mango",
+        "milk"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "ice cream scoop",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "img_src": "lemonsoda.jpg",
+      "title": "Lemon Soda",
+      "description": "refreshing lemon soda",
+      "isVeg": true,
+      "cuisine": "general",
+      "mrp_price": 60,
+      "quantity_type": "glass",
+      "tags": [
+        "cold",
+        "drink"
+      ],
+      "category": [
+        "ice-cream and beverages"
+      ],
+      "discount": 0,
+      "ingredients": [
+        "lemon",
+        "soda"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "mint",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "img_src": "rosagulla.jpg",
+      "title": "Rosagulla",
+      "description": "soft spongy balls soaked in sugar syrup",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 25,
+      "quantity_type": "piece",
+      "tags": [
+        "sweet"
+      ],
+      "category": [
+        "dessert"
+      ],
+      "discount": 5,
+      "ingredients": [
+        "milk",
+        "sugar"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "extra syrup",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "img_src": "kheer.jpg",
+      "title": "Kheer",
+      "description": "traditional rice pudding",
+      "isVeg": true,
+      "cuisine": "north-Indian",
+      "mrp_price": 110,
+      "quantity_type": "bowl",
+      "tags": [
+        "sweet"
+      ],
+      "category": [
+        "dessert"
+      ],
+      "discount": 10,
+      "ingredients": [
+        "milk",
+        "rice",
+        "sugar"
+      ],
+      "addon": [
+        {
+          "id": 1,
+          "title": "dry fruits",
+          "price": 25
+        }
+      ]
+    }
+  ]
+}

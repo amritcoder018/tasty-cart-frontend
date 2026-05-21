@@ -1,0 +1,1 @@
+ npx concurrently "npx json-server json-file/db.json --host 0.0.0.0" "npx json-server json-file/cart.json --host 0.0.0.0 -p 3003" "npx json-server json-file/order.json --host 0.0.0.0 -p 3004" "npx json-server json-file/home.json --host 0.0.0.0 -p 3005"

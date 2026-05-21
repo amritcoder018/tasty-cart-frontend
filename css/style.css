@@ -1,0 +1,155 @@
+
+
+/* main{
+background-image: linear-gradient(90deg, #e19660, white);
+} */
+.menu-card {
+  max-width: 255px;
+}
+.card .price{
+  font-size: 25px;
+  color:green;
+  text-decoration: none;
+}
+.card img{
+  max-width: 250px;
+}
+
+.card button{
+  border-color: rgba(83, 72, 1, 0.897) ;
+  color: rgba(83, 72, 1, 0.897);
+}
+
+.card button:hover{
+ background-color: rgba(83, 72, 1, 0.897);
+ color: white;
+}
+.maxprice{
+  color:grey;
+  text-decoration: line-through;
+}
+.disc{
+  color:green;
+  border-radius: 50%;
+  background-color: yellow;
+  font-size: 20px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+
+
+
+
+.card{
+   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+   cursor: pointer;
+}
+
+.card-text-div{
+  max-width: 100px;
+}
+
+.card-text-div p{
+  font-size: 10px;
+}
+.card-img-div{
+  position: relative;      /* anchor for absolute child */
+}
+.heart-badge {
+  background-color: #ffffff3a;
+   color: rgba(0, 0, 0, 0.6);
+  transition: transform 0.3s ease, color 0.3s ease;
+  /* transition: transform 0.3s ease, color 0.3s ease; */
+}
+
+.added{
+color:red;
+background-color: #ffffff47;
+transform: scale(1.15);
+}
+
+.heart-badge.heart-active {
+  transform: scale(1.15);
+  transition: transform 0.3s ease;
+}
+.heart-active-added {
+  transform: scale(1);
+  transition: transform 0.3s ease;
+  /* transform: scale(1.15); */
+}
+ /* .card:hover .img-hover-wrapper img {
+  transform: scale(1.1);
+} */
+
+.img-hover-wrapper {
+  position: relative;   /* creates stacking context */
+  overflow: hidden;     /* clips zoomed image */
+}
+
+/* image layer */
+.img-hover-wrapper img {
+  position: relative;
+  z-index: 1;           /* stays below badge */
+  transition: transform 0.4s ease;
+}
+
+.food-img{
+        height: 200px;
+      }
+      .fit-content {
+  height: fit-content;
+}
+   #filterPanel .card {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 1rem;
+  background-image: linear-gradient(135deg, #804215, #000000);
+
+}
+
+#filterPanel .card::-webkit-scrollbar {
+  width: 6px;
+}
+
+#filterPanel .card::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.87);
+  border-radius: 4px;
+}
+
+#filterPanel .card::-webkit-scrollbar-track {
+  background: transparent;
+}
+/* .badge-heart {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+} */
+
+
+@media (max-width: 576px) {
+  #filterPanel .card {
+    max-height: 60vh;
+  }
+}
+
+
+      .search-filter {
+  position: sticky;
+  max-height: 100px;
+  background-image: linear-gradient(180deg, #e98e4d,#f4eeeb, #ffffff0a);
+  top: 100px; /* adjust to your header height */
+  z-index: 1020; /* below navbar (Bootstrap navbar is ~1030) */
+}
+.filter-delete{
+  cursor: pointer;
+  font-size: 25px;
+  color:rgb(190, 62, 62);
+}
+.filter-delete:hover{
+  color:rgb(244, 14, 14);
+  font-size: 27px;
+}
+

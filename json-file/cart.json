@@ -1,0 +1,46 @@
+{
+  "cart": [
+    {
+      "itemId": "2",
+      "itemName": "Paneer Tikka",
+      "isVeg": true,
+      "price": 220,
+      "discount": 15,
+      "addons": [
+        {
+          "id": 1,
+          "title": "green chutney",
+          "price": 20,
+          "qty": 0
+        },
+        {
+          "id": 2,
+          "title": "mayonnaise",
+          "price": 20,
+          "qty": 0
+        }
+      ],
+      "qty": 4,
+      "img_src": "paneert.jpg",
+      "id": 1
+    },
+    {
+      "itemId": "3",
+      "itemName": "Chicken Biryani",
+      "isVeg": false,
+      "price": 300,
+      "discount": 20,
+      "addons": [
+        {
+          "id": 1,
+          "title": "extra raita",
+          "price": 30,
+          "qty": 0
+        }
+      ],
+      "qty": 2,
+      "img_src": "biryani.jpg",
+      "id": 2
+    }
+  ]
+}
